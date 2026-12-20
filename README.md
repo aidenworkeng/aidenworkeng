@@ -1,21 +1,20 @@
 # Hi, I'm Aiden
 
-High school student focused on Computer Engineering and Mechinical Engineering. Building hardware and software projects in autonomous systems, embedded electronics, and more.
+High school senior from  New York who's into sustainability, eco design and design in general. I'm heading into construction and design in college.
 
-## Current Projects
+## Projects
 
-* **Drone PID Control Research** — Studying PID vs. adaptive control algorithms using real flight data
-* **NASA Stardance Challenge** — GPS signal degradation prediction using solar weather data
-* **Rocket Telemetry System** — Low-cost real-time data transmission for model rockets
-* **Wildfire Detection System** — Thermal imaging and sensor-based early warning device
+- **Sustainable Home Design.** An eco house I'm modeling in Revit, built around using less energy and fewer materials.
+- **Tonawanda Coke Site Study.** A redesign of a polluted industrial site in my hometown into something people would actually want to be near.
+- **Wildfire Detection System.** An early warning device that uses thermal imaging and sensors to catch fires before they spread.
+- **Election Simulator (in progress).** A civic-education app that simulates both houses of Congress. The presidential race is next.
+- **Politician Data Site (in progress).** Compares what politicians say with how they actually vote and who funds them.
 
 ## Interests
 
-Embedded systems · Computer vision · RF communications · Aerospace · Semiconductor devices · Cybersecurity
+Sustainability · Eco design · Architecture · Construction
 
-## Contact
+## Find me
 
-Feel free to explore my repositories below for project documentation and code.
-
-
-
+- [Portfolio](https://aidenworkeng.github.io)
+- [LinkedIn](https://www.linkedin.com/in/aidenhuff/)
